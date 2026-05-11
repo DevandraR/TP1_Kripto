@@ -1,0 +1,13 @@
+RSA-OAEP-256 Encryption Test — Plain Text Document
+===================================================
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.
+
+Special characters: àéîöü ñ ß © ® ™ ¥ € £ ¢
+Numbers: 0123456789
+Symbols: !@#$%^&*()_+-=[]{}|;':",./<>?
+
+This file is used to verify that plain-text data survives
+RSA-OAEP-256 encryption and decryption without corruption.
